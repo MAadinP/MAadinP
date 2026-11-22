@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **39 days** left in 2026!
+👉 **38 days** left in 2026!
 
-📅 Year Progress: █████████████████░░░ 89.04%
+📅 Year Progress: █████████████████░░░ 89.32%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -19,8 +19,8 @@ Hi there! Here's some fun info for today:
  <__.|_|-|_|
 ```
 
-> ### **Xiaosaurus**
-> A small ornithopod from late Jurassic Asia.
+> ### **Tianyuraptor**
+> A small, long-legged raptor from eastern Asia.
 
 ---
 
