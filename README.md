@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **38 days** left in 2026!
+👉 **37 days** left in 2026!
 
-📅 Year Progress: █████████████████░░░ 89.32%
+📅 Year Progress: █████████████████░░░ 89.59%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-             __
-            / _)
-     .-^^^-/ /
-  __/       /
- <__.|_|-|_|
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Tianyuraptor**
-> A small, long-legged raptor from eastern Asia.
+> ### **Torosaurus**
+> Was it really an elderly specimen of Triceratops?
 
 ---
 
