@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **37 days** left in 2026!
+👉 **36 days** left in 2026!
 
-📅 Year Progress: █████████████████░░░ 89.59%
+📅 Year Progress: █████████████████░░░ 89.86%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -19,8 +19,8 @@ __/       /
 <__.|_|-|_|
 ```
 
-> ### **Torosaurus**
-> Was it really an elderly specimen of Triceratops?
+> ### **Overosaurus**
+> This dwarf titanosaur was announced to the world in 2013.
 
 ---
 
