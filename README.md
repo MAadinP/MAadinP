@@ -3,24 +3,23 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **36 days** left in 2026!
+👉 **35 days** left in 2026!
 
-📅 Year Progress: █████████████████░░░ 89.86%
+📅 Year Progress: ██████████████████░░ 90.14%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-           __
-          / _)
-   .-^^^-/ /
-__/       /
-<__.|_|-|_|
+          __
+         /oo\
+        (    )
+         `--'
 ```
 
-> ### **Overosaurus**
-> This dwarf titanosaur was announced to the world in 2013.
+> ### **Pleurocoelus**
+> It was the official state dinosaur of Texas.
 
 ---
 
