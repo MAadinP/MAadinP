@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **35 days** left in 2026!
+👉 **34 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 90.14%
+📅 Year Progress: ██████████████████░░ 90.41%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -18,8 +18,8 @@ Hi there! Here's some fun info for today:
          `--'
 ```
 
-> ### **Pleurocoelus**
-> It was the official state dinosaur of Texas.
+> ### **Micropachycephalosaurus**
+> The current record-holder for longest dinosaur name.
 
 ---
 
