@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **33 days** left in 2026!
+👉 **32 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 90.68%
+📅 Year Progress: ██████████████████░░ 90.96%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-             __
-            / _)
-     .-^^^-/ /
-  __/       /
- <__.|_|-|_|
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Richardoestesia**
-> Named after the paleontologist Richard Estes.
+> ### **Linhevenato**
+> r This troodont was recently discovered in Mongolia.
 
 ---
 
