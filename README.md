@@ -3,24 +3,23 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **32 days** left in 2026!
+👉 **31 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 90.96%
+📅 Year Progress: ██████████████████░░ 91.23%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-           __
-          / _)
-   .-^^^-/ /
-__/       /
-<__.|_|-|_|
+          __
+         /oo\
+        (    )
+         `--'
 ```
 
-> ### **Linhevenato**
-> r This troodont was recently discovered in Mongolia.
+> ### **Eotriceratops**
+> This "dawn Triceratops" was recently discovered in Canada.
 
 ---
 
