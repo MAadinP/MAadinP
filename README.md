@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **31 days** left in 2026!
+👉 **30 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 91.23%
+📅 Year Progress: ██████████████████░░ 91.51%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -18,8 +18,8 @@ Hi there! Here's some fun info for today:
          `--'
 ```
 
-> ### **Eotriceratops**
-> This "dawn Triceratops" was recently discovered in Canada.
+> ### **Camptosaurus**
+> A close relative of Iguanodon.
 
 ---
 
