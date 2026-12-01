@@ -3,23 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **30 days** left in 2026!
+👉 **29 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 91.51%
+📅 Year Progress: ██████████████████░░ 91.78%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-          __
-         /oo\
-        (    )
-         `--'
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Camptosaurus**
-> A close relative of Iguanodon.
+> ### **Metriacanthosaurus**
+> Yet another dinosaur that was once mistaken for Megalosaurus.
 
 ---
 
