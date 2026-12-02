@@ -3,24 +3,23 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **29 days** left in 2026!
+👉 **28 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 91.78%
+📅 Year Progress: ██████████████████░░ 92.05%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-           __
-          / _)
-   .-^^^-/ /
-__/       /
-<__.|_|-|_|
+          __
+         /oo\
+        (    )
+         `--'
 ```
 
-> ### **Metriacanthosaurus**
-> Yet another dinosaur that was once mistaken for Megalosaurus.
+> ### **Europelta**
+> This early nodosaur was recently discovered in Spain.
 
 ---
 
