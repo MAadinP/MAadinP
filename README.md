@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **28 days** left in 2026!
+👉 **27 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 92.05%
+📅 Year Progress: ██████████████████░░ 92.33%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -18,8 +18,8 @@ Hi there! Here's some fun info for today:
          `--'
 ```
 
-> ### **Europelta**
-> This early nodosaur was recently discovered in Spain.
+> ### **Sauropelta**
+> This ankylosaur's armor helped keep raptors at bay.
 
 ---
 
