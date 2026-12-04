@@ -3,23 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **27 days** left in 2026!
+👉 **26 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 92.33%
+📅 Year Progress: ██████████████████░░ 92.60%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-          __
-         /oo\
-        (    )
-         `--'
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Sauropelta**
-> This ankylosaur's armor helped keep raptors at bay.
+> ### **Ouranosaurus**
+> Scientists can't decide if this herbivore had a sail or a hump.
 
 ---
 
