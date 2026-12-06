@@ -3,23 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **25 days** left in 2026!
+👉 **24 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 92.88%
+📅 Year Progress: ██████████████████░░ 93.15%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-          __
-         /oo\
-        (    )
-         `--'
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Limaysaurus**
-> It was once classified as a species of Rebbachisaurus.
+> ### **Compsognathus**
+> This dinosaur was the size of a chicken, but much meaner.
 
 ---
 
