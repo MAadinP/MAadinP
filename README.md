@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **24 days** left in 2026!
+👉 **23 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 93.15%
+📅 Year Progress: ██████████████████░░ 93.42%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-           __
-          / _)
-   .-^^^-/ /
-__/       /
-<__.|_|-|_|
+             __
+            / _)
+     .-^^^-/ /
+  __/       /
+ <__.|_|-|_|
 ```
 
-> ### **Compsognathus**
-> This dinosaur was the size of a chicken, but much meaner.
+> ### **Suzhousaurus**
+> A large, early Cretaceous therizinosaur.
 
 ---
 
