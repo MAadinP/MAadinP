@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **22 days** left in 2026!
+👉 **21 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 93.70%
+📅 Year Progress: ██████████████████░░ 93.97%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-           __
-          / _)
-   .-^^^-/ /
-__/       /
-<__.|_|-|_|
+             __
+            / _)
+     .-^^^-/ /
+  __/       /
+ <__.|_|-|_|
 ```
 
-> ### **Machairasaurus**
-> This "short scimitar lizard" was a close relative of Oviraptor.
+> ### **Santanaraptor**
+> Named after Brazil's Santana formation.
 
 ---
 
