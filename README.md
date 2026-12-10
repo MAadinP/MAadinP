@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **21 days** left in 2026!
+👉 **20 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 93.97%
+📅 Year Progress: ██████████████████░░ 94.25%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-             __
-            / _)
-     .-^^^-/ /
-  __/       /
- <__.|_|-|_|
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Santanaraptor**
-> Named after Brazil's Santana formation.
+> ### **Balaur**
+> This "stocky dragon" was recently discovered in Romania.
 
 ---
 
