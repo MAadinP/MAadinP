@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **20 days** left in 2026!
+👉 **19 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 94.25%
+📅 Year Progress: ██████████████████░░ 94.52%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-           __
-          / _)
-   .-^^^-/ /
-__/       /
-<__.|_|-|_|
+             __
+            / _)
+     .-^^^-/ /
+  __/       /
+ <__.|_|-|_|
 ```
 
-> ### **Balaur**
-> This "stocky dragon" was recently discovered in Romania.
+> ### **Gobiceratops**
+> This ceratopsian's tiny skull was found in the Gobi Desert.
 
 ---
 
