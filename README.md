@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **19 days** left in 2026!
+👉 **18 days** left in 2026!
 
-📅 Year Progress: ██████████████████░░ 94.52%
+📅 Year Progress: ██████████████████░░ 94.79%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-             __
-            / _)
-     .-^^^-/ /
-  __/       /
- <__.|_|-|_|
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Gobiceratops**
-> This ceratopsian's tiny skull was found in the Gobi Desert.
+> ### **Delapparentia**
+> This ornithopod was initially classified as a species of Iguanodon.
 
 ---
 
