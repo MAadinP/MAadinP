@@ -3,23 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **16 days** left in 2026!
+👉 **15 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 95.34%
+📅 Year Progress: ███████████████████░ 95.62%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-          __
-         /oo\
-        (    )
-         `--'
+             __
+            / _)
+     .-^^^-/ /
+  __/       /
+ <__.|_|-|_|
 ```
 
-> ### **Centrosaurus**
-> Like a unicorn, this ceratopsian only had one horn.
+> ### **Lexovisaurus**
+> One of the oldest European stegosaurs.
 
 ---
 
