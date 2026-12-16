@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **15 days** left in 2026!
+👉 **14 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 95.62%
+📅 Year Progress: ███████████████████░ 95.89%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -19,8 +19,8 @@ Hi there! Here's some fun info for today:
  <__.|_|-|_|
 ```
 
-> ### **Lexovisaurus**
-> One of the oldest European stegosaurs.
+> ### **Goyocephale**
+> A primitive bonehead from Asia.
 
 ---
 
