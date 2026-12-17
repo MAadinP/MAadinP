@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **14 days** left in 2026!
+👉 **13 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 95.89%
+📅 Year Progress: ███████████████████░ 96.16%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-             __
-            / _)
-     .-^^^-/ /
-  __/       /
- <__.|_|-|_|
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Goyocephale**
-> A primitive bonehead from Asia.
+> ### **Ozraptor**
+> Not much is known about this Australian theropod.
 
 ---
 
