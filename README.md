@@ -3,23 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **12 days** left in 2026!
+👉 **11 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 96.44%
+📅 Year Progress: ███████████████████░ 96.71%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-          __
-         /oo\
-        (    )
-         `--'
+             __
+            / _)
+     .-^^^-/ /
+  __/       /
+ <__.|_|-|_|
 ```
 
-> ### **Duriavenator**
-> Yet another theropod that was once assigned to Megalosaurus.
+> ### **Jeyawati**
+> Its name is Zuni for "grinding mouth".
 
 ---
 
