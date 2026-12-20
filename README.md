@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **11 days** left in 2026!
+👉 **10 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 96.71%
+📅 Year Progress: ███████████████████░ 96.99%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -19,8 +19,8 @@ Hi there! Here's some fun info for today:
  <__.|_|-|_|
 ```
 
-> ### **Jeyawati**
-> Its name is Zuni for "grinding mouth".
+> ### **Albertaceratops**
+> The most basal "centrosaurine" yet identified.
 
 ---
 
