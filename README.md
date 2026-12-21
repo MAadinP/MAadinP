@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **10 days** left in 2026!
+👉 **9 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 96.99%
+📅 Year Progress: ███████████████████░ 97.26%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
@@ -19,8 +19,8 @@ Hi there! Here's some fun info for today:
  <__.|_|-|_|
 ```
 
-> ### **Albertaceratops**
-> The most basal "centrosaurine" yet identified.
+> ### **Dravidosaurus**
+> This "dinosaur" may actually have been a marine reptile.
 
 ---
 
