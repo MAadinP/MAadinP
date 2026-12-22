@@ -3,24 +3,24 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **9 days** left in 2026!
+👉 **8 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 97.26%
+📅 Year Progress: ███████████████████░ 97.53%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-             __
-            / _)
-     .-^^^-/ /
-  __/       /
- <__.|_|-|_|
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
-> ### **Dravidosaurus**
-> This "dinosaur" may actually have been a marine reptile.
+> ### **Unknown Dino**
+> Could not fetch dinosaur data
 
 ---
 
