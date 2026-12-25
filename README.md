@@ -3,19 +3,20 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **6 days** left in 2026!
+👉 **5 days** left in 2026!
 
-📅 Year Progress: ███████████████████░ 98.08%
+📅 Year Progress: ███████████████████░ 98.36%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-          __
-         /oo\
-        (    )
-         `--'
+           __
+          / _)
+   .-^^^-/ /
+__/       /
+<__.|_|-|_|
 ```
 
 > ### **Unknown Dino**
