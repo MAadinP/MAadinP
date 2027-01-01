@@ -3,9 +3,9 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **-1 days** left in 2026!
+👉 **363 days** left in 2027!
 
-📅 Year Progress: ████████████████████ 100.00%
+📅 Year Progress: ░░░░░░░░░░░░░░░░░░░░ 0.27%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
