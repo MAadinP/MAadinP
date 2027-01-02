@@ -3,20 +3,20 @@
 Hi there! Here's some fun info for today:
 
 ## 📅 Days Until New Year
-👉 **363 days** left in 2027!
+👉 **362 days** left in 2027!
 
-📅 Year Progress: ░░░░░░░░░░░░░░░░░░░░ 0.27%
+📅 Year Progress: ░░░░░░░░░░░░░░░░░░░░ 0.55%
 
 ## 🌟 🦕 Dinosaur of the Day 🌟
 
 <div align="center">
 
 ```text
-           __
-          / _)
-   .-^^^-/ /
-__/       /
-<__.|_|-|_|
+             __
+            / _)
+     .-^^^-/ /
+  __/       /
+ <__.|_|-|_|
 ```
 
 > ### **Unknown Dino**
